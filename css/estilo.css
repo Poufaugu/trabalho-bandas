@@ -1,0 +1,150 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    color: white;
+}
+body{
+       background-image: 
+    linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)),
+    url("https://portalc3.net/wp-content/uploads/2023/04/Ataulfo-Alves-1.png");
+    background-size: cover;
+    height: 100%;
+    width: 100%;
+        font-family: Arial, sans-serif;
+}
+.container {
+    max-width: 600px;
+    margin: 50px auto;
+    padding: 30px;
+
+    border-radius: 10px;
+    box-shadow: 0 0 15px #000;
+}
+
+h1 {
+    text-align: center;
+    margin-bottom: 30px;
+    color: #ffffff;
+}
+
+h2{
+        text-align: center;
+    margin-bottom: 30px;
+    color: #ffffff;
+}
+ul#lista-musicas {
+    list-style: none;
+    padding: 0;
+}
+
+ul#lista-musicas li {
+    padding: 15px;
+    margin: 10px 0;
+    background: #2c2c2c;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+ul#lista-musicas li:hover {
+    background: #00ffcc;
+    color: #000;
+}
+
+audio {
+    width: 100%;
+    margin-top: 20px;
+}
+
+header {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    background-color: black;
+  align-items: center;
+}
+
+a {
+    text-decoration: none;
+    color: white;
+}
+
+.separar {
+    display: flex;
+    justify-items: flex-start;
+    gap: 25px;
+}
+
+.menu {
+    display: flex;
+    justify-content: end;
+}
+
+.botao {
+      display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 10px;
+    border: 1px solid rgb(255, 255, 255);
+    width: 100px;
+    height: 20px;
+    text-decoration: none;
+    transition: 0.3s;
+    padding: 20px;
+    border-radius: 3px;
+    
+}
+
+.botao:hover {
+    background-color: #ffffff;        /* azul mais escuro no hover */
+    transform: translateY(-4px);      /* levanta um pouco */
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+.botao:active {
+    transform: translateY(-1px);      /* leve afundada ao clicar */
+}
+
+.botao li {
+    list-style: none;
+}
+
+.botao:hover li {
+    color: black;
+}
+img{
+    height: 100px;
+}
+section{
+    
+    background-image: 
+    linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)),
+    url("https://portalc3.net/wp-content/uploads/2023/04/Ataulfo-Alves-1.png");
+    background-size: cover;
+    height: 100%;
+    width: 100%;
+}
+footer{
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 0 15px #000;
+}
+p{
+    font-size: 25px;
+  color: rgb(255, 255, 255);
+}
+.borde{  
+    padding: 40px;
+}
+ul{
+     padding: 30px;
+
+}
+.figura{
+    font-size: xx-large;
+}
+li{
+    padding: 10px;
+   list-style: none;
+}
